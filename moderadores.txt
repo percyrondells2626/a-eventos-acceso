@@ -1,6 +1,3 @@
-# Moderadores autorizados para usar A-Eventos.asi
-# Un nick por linea. El tag de clan, las mayusculas y espacio/guion bajo no importan.
-# Las lineas que empiezan con # se ignoran.
 Jeral
 Lia_Rondell_
 LAMINEYAMAL_
