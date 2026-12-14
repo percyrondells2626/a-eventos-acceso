@@ -2,13 +2,13 @@
 # Un nick por linea. El tag de clan, las mayusculas y espacio/guion bajo no importan.
 # Las lineas que empiezan con # se ignoran.
 Jeral
-Lia_Rondell
-LAMINEYAMAL
-Diego_Mayson
-angelitoskrmstdz
-MASCHERANO
+Lia_Rondell_
+LAMINEYAMAL_
+Diego_Mayson_
+angelitoskrmstdz_
+MASCHERANO_
 Luigi_Moretti
-Spirt
+Spirt_
 Magoya_
 TizianoBarzini
 Ivanov
