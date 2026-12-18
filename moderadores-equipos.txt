@@ -1,0 +1,28 @@
+# A-Eventos | Equipos autorizados
+# Formato: Nick | codigo_principal | codigo_secundario
+# Un nick solo queda pendiente. Se admiten hasta dos codigos distintos por nick.
+# Copia el codigo de Registro GitHub en el aviso de Discord tras confirmar el equipo.
+
+Jeral
+Lia_Rondell_
+LAMINEYAMAL_
+Diego_Mayson_
+angelitoskrmstdz_
+MASCHERANO_
+Luigi_Moretti
+Spirt_
+Magoya_
+TizianoBarzini
+Ivanov
+Lisandro_Brownss
+Limoneishon
+Fokuss
+Kevin_Arguedas
+Reiner_Weasley
+Nicolas_Money
+Percy_Rondell
+HARVEYN_
+Jayden_Guzman
+Scarlett_Pearce
+Solo
+Mod_Global
