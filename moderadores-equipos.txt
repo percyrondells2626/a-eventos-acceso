@@ -1,7 +1,6 @@
-# A-Eventos | Equipos autorizados
 # Formato: Nick | codigo_principal | codigo_secundario
-# Un nick solo queda pendiente. Se admiten hasta dos codigos distintos por nick.
-# Copia el codigo de Registro GitHub en el aviso de Discord tras confirmar el equipo.
+# un nick solo queda pendiente, se admiten hasta dos codigos distintos por nick
+# copiar el codigo de Registro GitHub en el aviso de discord tras confirmar el equipo
 
 Jeral
 Lia_Rondell_
